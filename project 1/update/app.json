@@ -1,6 +1,6 @@
 {
 "name": "DiskSanitizer",
-"version": 1.4,
-"what is new": "إتاحة تطهير الأقراص والأقسام المقفولة بBitLocker\nإضافة أدوات صيانة متقدمة مهمة\nإصلاح نظام التطهير\nإصلاح أخطاء مهمة",
-"download": "https://github.com/MesterAbdAlrhmanMohmed/MyBusiness/releases/download/DiskSanitizer_version_1.4/DiskSanitizer_version_1.4.exe"
+"version": 1.5,
+"what is new": "إتاحة تشغيل العمليات على الأقراص بالتوازي\nتحسين الكثير من أداء العمليات المتقدمة\nإصلاح أخطاء مهمة",
+"download": "https://github.com/MesterAbdAlrhmanMohmed/MyBusiness/releases/download/DiskSanitizer_version_1.5/DiskSanitizer_version_1.5.exe"
 }
